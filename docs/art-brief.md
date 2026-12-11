@@ -16,6 +16,10 @@ pictures together and adjust this brief. In the end nabriis delivers the whole s
 The game should look warm, colourful and clear. A player sees it on a small phone screen, so each thing must be
 easy to recognise at a glance.
 
+The adventure map of Heroes of Might and Magic 3 inspires the look: its warm, clear colours, its distinct biomes and
+loot that reads at a few pixels (`docs/game-direction.md`). Itheros takes the feel only. Every picture is new and
+copies no art from it.
+
 ### The view
 - The world is seen from above, like a painted map: top-down or slightly tilted (2.5D).
 - Objects in the world (a chest, a tree, an ore vein) stand on the ground in that same view.
